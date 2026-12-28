@@ -2,7 +2,7 @@
     "projects": [
         {
             "id": 1,
-            "imageUrl": "src/assets/images/drum-kit-min.png",
+            "imageUrl": "/images/drum-kit-min.png",
             "title": "Drum Kit",
             "URL": "https://fabscg.github.io/drum-kit/",
             "github": "https://github.com/Fabscg/drum-kit",
@@ -10,7 +10,7 @@
         },
         {
             "id": 2,
-            "imageUrl": "src/assets/images/Lanterna-restaurant-min.png",
+            "imageUrl": "/images/Lanterna-restaurant-min.png",
             "title": "Lanterna|Restaurant and Marketplace",
             "URL": "https://lanterna-marketplace-ee30b.web.app",
             "github": "https://github.com/Fabscg/lanterna-marketplace",
@@ -18,7 +18,7 @@
         },
         {
             "id": 3,
-            "imageUrl": "src/assets/images/artist-and-lyrics-project-min.png",
+            "imageUrl": "/images/artist-and-lyrics-project-min.png",
             "title": "Artist & Lyrics",
             "URL": "https://chamibia.github.io/lyrics-finder/",
             "github": "https://github.com/Fabscg/lyrics-finder",
@@ -26,7 +26,7 @@
         },
         {
             "id": 4,
-            "imageUrl": "src/assets/images/run-buddy-min.png",
+            "imageUrl": "/images/run-buddy-min.png",
             "image": "gs://web-portfolio-1bf32.appspot.com/images/run-buddy.png",
             "title": "Run Buddy",
             "URL": "https://fabscg.github.io/run-buddy/",
@@ -35,7 +35,7 @@
         },
         {
             "id": 5,
-            "imageUrl": "src/assets/images/bike-haven-min.png",
+            "imageUrl": "/images/bike-haven-min.png",
             "title": "Bike Haven",
             "URL": "https://bike-haven.herokuapp.com/",
             "github": "https://github.com/Fabscg/Bike-Haven",
@@ -52,7 +52,7 @@
         },
         {
             "id": 7,
-            "imageUrl": "src/assets/images/tech-blog-site-min.png",
+            "imageUrl": "/images/tech-blog-site-min.png",
             "title": "Tech Blog",
             "URL": "https://afternoon-crag-71461.herokuapp.com/login",
             "github": "https://github.com/Fabscg/MVC-challenge-ITblog",
