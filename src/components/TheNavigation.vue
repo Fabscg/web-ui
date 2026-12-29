@@ -15,7 +15,7 @@
         <i class="text-white fa fa-remove"></i>
       </a>
       <img
-        src="/src/assets/images/profile-min.jpeg"
+        src="/images/profile-min.jpeg"
         class="rounded-full mx-auto my-4"
         style="width:45%;"
       >

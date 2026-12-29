@@ -59,20 +59,18 @@
   
   <script>
   export default {
-  data() {
-    return {
-      projects: [], // Initialize as empty, fetched data will populate this
-    }
-  },
-  mounted() {
-    // Fetch from the root public directory
-    fetch('/data.json') 
-      .then((response) => response.json())
-      .then((data) => {
-        this.projects = data.projects
-      })
-      .catch((err) => console.error("Error loading JSON:", err))
-  },
+    name: "Photos",
+    props: {
+      photos: {
+        type: Array,
+        required: true,
+      },
+    },
+    data() {
+      return {
+        activeIndex: null,
+      };
+    },
     methods: {
       openImage(index) {
         this.activeIndex = index;

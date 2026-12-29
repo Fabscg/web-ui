@@ -73,7 +73,7 @@
       <!-- Image -->
       <div class="w-[400px] h-[500px]">
         <img
-          src="../assets/images/phographer.jpeg"
+          src="/images/phographer.jpeg"
           alt="profile"
           class="w-full h-full object-cover"
         />
@@ -108,22 +108,20 @@ export default {
       showModal: false,
       enlargedPhoto: null,
       photos: [
-        { id: 1, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2FToronto.jpeg?alt=media&token=d0ccba1c-1e56-4670-9a9d-97bd38050cf6", alt: "Toronto" },
-        { id: 2, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2Fcardinal.jpeg?alt=media&token=ebe89806-4da0-4113-9ff7-c4faf3828949", alt: "Cardinal" },
-        { id: 3, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2Fwasp.jpeg?alt=media&token=8a6a83ff-d26a-42f3-abfb-f9db9f0c9f14", alt: "Wasp" },
-        { id: 4, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2FWoodpecker.jpeg?alt=media&token=eb421d78-d8af-4557-9c82-9c67c65b57e7", alt: "Woodpecker" },
-        { id: 5, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2Fsunset.jpeg?alt=media&token=0d408d2f-13e1-434c-aec2-4523c28d34ca", alt: "Sunset" },
-        { id: 6, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2Fautum.jpeg?alt=media&token=15df45cf-7de3-4c8b-b969-af27a8f18c5a", alt: "Autumn" },
-        { id: 7, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2FshapeOfTrees.jpeg?alt=media&token=b31203bf-0865-4d63-95ce-2d18620e0add", alt: "Pink Sky" },
-        { id: 8, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2FfullMoon.jpeg?alt=media&token=421281a2-6b34-4b69-93d3-a5abe7c45ba8", alt: "Full Moon" },
-        { id: 9, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2Feagle.jpeg?alt=media&token=c0eff008-bcb9-4890-b189-37cc50c777ea", alt: "Sharp-Shinned Hawk" },
-        { id: 10, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2FdryLeaves.jpg?alt=media&token=30e62692-1185-4eac-b53e-6d9079df4dff", alt: "Dry Leaves" },
-        { id: 11, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2Fcntower.jpeg?alt=media&token=8f6a326c-2369-4e98-9ee5-f36655a4faea", alt: "CN Tower" },
-        { id: 12, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2FCemetery.jpeg?alt=media&token=def8f9b5-1977-4afa-8da7-c53231a7ee5b", alt: "Cemetery" },
-        { id: 13, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2Fchickadee.jpeg?alt=media&token=6828ef3b-2caf-4b6b-bf4f-6f0dcae2c97f", alt: "Chickadee"},
-        { id: 14, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2Fkitesurfers.jpeg?alt=media&token=27921390-03c7-4689-a84e-a56d489f7e2c", alt: "kiteboarding"},
-        { id: 15, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2Fbike%26city.jpg?alt=media&token=1ae93372-3931-44c0-9cdc-39fc8bd8602f", alt: "City Cycling"},
-        { id: 16, src: "https://firebasestorage.googleapis.com/v0/b/web-portfolio-1bf32.appspot.com/o/images%2FBluejay.jpeg?alt=media&token=5f42a910-aff0-472d-9b76-36d58a143c75", alt: "Bluejay"}
+        { id: 1, src: "/images/Toronto.jpeg", alt: "Toronto" },
+        { id: 2, src: "/images/cardinal.jpeg", alt: "Cardinal" },
+        { id: 3, src: "/images/wasp.jpeg", alt: "Wasp" },
+        { id: 4, src: "/images/Woodpecker.jpeg", alt: "Woodpecker" },
+        { id: 5, src: "/images/sunset.jpeg", alt: "Sunset" },
+        { id: 6, src: "/images/autum.jpeg", alt: "Autumn" },
+        { id: 7, src: "/images/shapeOfTrees.jpeg", alt: "Pink Sky" },
+        { id: 8, src: "/images/fullMoon.jpeg", alt: "Full Moon" },
+        { id: 9, src: "/images/eagle.jpeg", alt: "Sharp-Shinned Hawk" },
+        { id: 10, src: "/images/dryLeaves.jpg", alt: "Dry Leaves" },
+        { id: 11, src: "/images/cntower.jpeg", alt: "CN Tower" },
+        { id: 12, src: "/images/Cemetery.jpeg", alt: "Cemetery" },
+        { id: 13, src: "/images/chickadee.jpeg", alt: "Chickadee"},
+        { id: 14, src: "/images/Toronto.jpeg", alt: "City Cycling"}
       ],
     }
   },
