@@ -2,7 +2,7 @@
   <main class="text-center h-screen overflow-hidden">
     <!-- Background image -->
     <img
-      src="/src/assets/images/computerScreen.jpg"
+      src="/images/computerScreen.jpg"
       alt="laptop"
       class="fixed top-0 left-0 lg:w-full w-fit lg:h-auto h-full object-cover opacity-50"
     />

@@ -2,7 +2,7 @@
     "projects": [
         {
             "id": 1,
-            "imageUrl": "src/assets/images/drum-kit-min.png",
+            "imageUrl": "/images/drum-kit-min.png",
             "title": "Drum Kit",
             "URL": "https://fabscg.github.io/drum-kit/",
             "github": "https://github.com/Fabscg/drum-kit",
@@ -10,7 +10,7 @@
         },
         {
             "id": 2,
-            "imageUrl": "src/assets/images/Lanterna-restaurant-min.png",
+            "imageUrl": "/images/Lanterna-restaurant-min.png",
             "title": "Lanterna|Restaurant and Marketplace",
             "URL": "https://lanterna-marketplace-ee30b.web.app",
             "github": "https://github.com/Fabscg/lanterna-marketplace",
@@ -18,16 +18,15 @@
         },
         {
             "id": 3,
-            "imageUrl": "src/assets/images/artist-and-lyrics-project-min.png",
+            "imageUrl": "/images/artist-and-lyrics-project-min.png",
             "title": "Artist & Lyrics",
             "URL": "https://chamibia.github.io/lyrics-finder/",
             "github": "https://github.com/Fabscg/lyrics-finder",
-            "description": "This was the first project that I participated in with a team. The six team members divided the work to   make this amazing page that enables users to type a musician's name and then several songs from that artist appear. Once a song is selected, the lyrics appear. Alternatively, a user can type the song title and the lyrics will show up. This site is good for singers who want to reproduce music by other artists, or for music enthusiasts who want to learn their favourite songs. I was responsible for the front-end, so I used flexbox in order to make it functional and responsive, too. We used two different APIs (iTunes and lyrics.ovh), HTML, CSS and JavaScript."
+            "description": "This was the first project that I participated in with a team. The six team members divided the work to   make this amazing page that enables users to type a musician's name and then several songs from that artist appear. Once a song is selected, the lyrics appear. descriptionernatively, a user can type the song title and the lyrics will show up. This site is good for singers who want to reproduce music by other artists, or for music enthusiasts who want to learn their favourite songs. I was responsible for the front-end, so I used flexbox in order to make it functional and responsive, too. We used two different APIs (iTunes and lyrics.ovh), HTML, CSS and JavaScript."
         },
         {
             "id": 4,
-            "imageUrl": "src/assets/images/run-buddy-min.png",
-            "image": "gs://web-portfolio-1bf32.appspot.com/images/run-buddy.png",
+            "imageUrl": "/images/run-buddy-min.png",
             "title": "Run Buddy",
             "URL": "https://fabscg.github.io/run-buddy/",
             "github": "https://github.com/Fabscg/run-buddy",
@@ -35,7 +34,7 @@
         },
         {
             "id": 5,
-            "imageUrl": "src/assets/images/bike-haven-min.png",
+            "imageUrl": "/images/bike-haven-min.png",
             "title": "Bike Haven",
             "URL": "https://bike-haven.herokuapp.com/",
             "github": "https://github.com/Fabscg/Bike-Haven",
@@ -43,7 +42,7 @@
         },
         {
             "id": 6,
-            "imageUrl": "src/assets/images/mission-possible-min.png",
+            "imageUrl": "/images/mission-possible-min.png",
             "title": "Mission: Possible",
             "URL": "https://glacial-cliffs-90348.herokuapp.com/",
             "github": "https://github.com/Fabscg/group-3-project",
@@ -52,7 +51,7 @@
         },
         {
             "id": 7,
-            "imageUrl": "src/assets/images/tech-blog-site-min.png",
+            "imageUrl": "/images/tech-blog-site-min.png",
             "title": "Tech Blog",
             "URL": "https://afternoon-crag-71461.herokuapp.com/login",
             "github": "https://github.com/Fabscg/MVC-challenge-ITblog",
@@ -60,7 +59,7 @@
         },
         {
             "id": 8,
-            "imageUrl": "src/assets/images/passGenerator-min.png",
+            "imageUrl": "/images/passGenerator-min.png",
             "title": "Password Generator",
             "URL": "https://fabscg.github.io/passgenerator/",
             "github": "https://github.com/Fabscg/passgenerator",
